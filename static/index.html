@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Membra Operations Dashboard</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>Membra Network Dashboard</h1>
+    <div class="subtitle">Agent Operations Overseer &mdash; <span id="clock">--:--:--</span></div>
+  </header>
+
+  <section class="stats">
+    <div class="card" id="card-ledger-height">
+      <div class="value" id="stat-height">--</div>
+      <div class="label">Ledger Height</div>
+    </div>
+    <div class="card" id="card-dirs">
+      <div class="value" id="stat-dirs">--</div>
+      <div class="label">Watched Directories</div>
+    </div>
+    <div class="card" id="card-events">
+      <div class="value" id="stat-events">--</div>
+      <div class="label">Recent Events</div>
+    </div>
+    <div class="card" id="card-latest">
+      <div class="value" id="stat-latest">--</div>
+      <div class="label">Latest Block</div>
+    </div>
+  </section>
+
+  <div class="grid">
+    <section class="panel">
+      <h2>Watched Directories</h2>
+      <div id="dirs-table" class="table-wrap">Loading...</div>
+    </section>
+
+    <section class="panel">
+      <h2>Live Event Stream</h2>
+      <div id="events-table" class="table-wrap">Loading...</div>
+    </section>
+
+    <section class="panel wide">
+      <h2>Membra Ledger Explorer</h2>
+      <div id="ledger-table" class="table-wrap">Loading...</div>
+    </section>
+
+    <section class="panel wide">
+      <h2>Git History</h2>
+      <div id="commits-panel">
+        <select id="repo-select"><option value="">Select directory...</option></select>
+        <div id="commits-table" class="table-wrap">Select a directory above.</div>
+      </div>
+    </section>
+
+    <section class="panel wide">
+      <h2>Watcher Log</h2>
+      <pre id="log-pre" class="log">Loading...</pre>
+    </section>
+  </div>
+
+  <footer>
+    Membra Network &bull; Local Ledger <span id="footer-file"></span>
+  </footer>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
